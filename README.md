@@ -1,26 +1,54 @@
-<h2 align="center">Hi there 👋</h2>
+<h2 align="center">Hi there, I'm Lijiawei 👋</h2>
 
-<h3 align="center">Python Full Stack Test Engineer · China 🇨🇳</h3>
+<h3 align="center">Test Development Engineer · AI Testing & Evaluation · Beijing, China 🇨🇳</h3>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Pactortester&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views" />
-  <a href="https://github.com/Pactortester?tab=repositories">
-    <img src="https://img.shields.io/github/stars/Pactortester?affiliations=OWNER&style=social" alt="GitHub Stars" />
+  <a href="mailto:jiawei.li2@qq.com">
+    <img src="https://img.shields.io/badge/Open%20to%20Work-Testing%20%2F%20AI%20Eval-2ea44f?style=flat" alt="Open to Work" />
+  </a>
+  <a href="https://tabqa.openutx.cn/">
+    <img src="https://img.shields.io/badge/Featured-TabQA-0e75b6?style=flat" alt="Featured Project: TabQA" />
+  </a>
+  <a href="mailto:jiawei.li2@qq.com">
+    <img src="https://img.shields.io/badge/Email-jiawei.li2%40qq.com-0e75b6?style=flat" alt="Email" />
   </a>
   <a href="https://openutx.cn/">
     <img src="https://img.shields.io/badge/Blog-openutx.cn-0e75b6?style=flat" alt="Blog" />
+  </a>
+  <img src="https://komarev.com/ghpvc/?username=Pactortester&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views" />
+  <a href="https://github.com/Pactortester?tab=repositories">
+    <img src="https://img.shields.io/github/stars/Pactortester?affiliations=OWNER&style=social" alt="GitHub Stars" />
   </a>
 </p>
 
 ---
 
+### 💼 Open to Work & Contact
+
+- 🎯 **Target Roles**: **测试开发 / AI 测试 / AI 评测 / 自动化测试**（Beijing · Open to Onsite / Remote）
+- 📧 **Email**: **[jiawei.li2@qq.com](mailto:jiawei.li2@qq.com)**（欢迎内推、岗位沟通与技术交流）
+- 📫 **Blog**: **[openutx.cn](https://openutx.cn/)**
+
+---
+
 ### 👨‍💻 About Me
 
-- 🌱 **Python Full Stack Test Engineer**
-- 🔭 Focus on **Automation Testing / Test Frameworks / CI/CD**
-- 🧪 Interested in **Auto Test Open Source**
-- ✍️ Writing & Sharing on **Blog & GitHub**
-- 📫 Blog: **[openutx.cn](https://openutx.cn/)**
+- 🌱 **Python Full Stack Test Engineer**，专注 **自动化测试框架、测试工具链研发、CI/CD 与 AI 测试/评测**
+- 🔭 擅长将工程化与 **AI Agent** 能力落地到实际质量保障与测试提效场景
+- 🧪 开源组织 **[@openutx](https://github.com/openutx)** 发起者，持续建设面向测试与研发的效率工具
+
+---
+
+### 🚀 Featured Projects
+
+- **[TabQA](https://tabqa.openutx.cn/)**（[Chrome Web Store](https://chromewebstore.google.com/detail/tabqa/ddbodfcbakkoakaonpodnpgbkmmgpedp) · [GitHub](https://github.com/openutx/TabQA)）
+  浏览器侧边栏 Android 零依赖真机测试与排障工具：基于 **WebUSB** 实现免本地 ADB/客户端的真机投屏操控、WebView 抓包（cURL / HAR 导出）、Logcat / Console 日志捕获、截图录屏与一键生成结构化 Bug 报告。
+- **[utx](https://github.com/openutx/utx)**
+  轻量级 Python UI 自动化测试框架，专注于用更简洁的 Python 代码编写与维护自动化测试。
+- **[phone-harness](https://github.com/Pactortester/phone-harness)**
+  面向 AI Agent 的手机控制与移动端自动化探索工具。
+- **[diskq](https://github.com/Pactortester/diskq)**
+  基于磁盘持久化的 Python 队列组件。
 
 ---
 
@@ -44,7 +72,7 @@
 
 ---
 
-### 📊 GitHub Activity
+### 📊 GitHub Activity & Follow Me
 
 <p align="center">
   <a href="https://github.com/Pactortester">
@@ -58,6 +86,7 @@
   <img
     src="https://user-images.githubusercontent.com/29191106/127762528-ea9f74aa-c69c-4751-acca-d321068925d2.jpg"
     alt="WeChat Official Account QR Code"
+    title="扫码关注微信公众号"
     width="160"
   />
 </p>
