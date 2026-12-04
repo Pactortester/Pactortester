@@ -35,26 +35,17 @@
 
 - 🌱 **Python Full Stack Test Engineer**，专注 **自动化测试框架、测试工具链研发、CI/CD 与 AI 测试/评测**
 - 🔭 擅长将工程化与 **AI Agent** 能力落地到实际质量保障与测试提效场景
-- 🧪 开源组织 **[@openutx](https://github.com/openutx)** 发起者、**[@smart-test-ti](https://github.com/smart-test-ti)** 核心成员（**SoloX** 主要开发者）
+- 🧪 开源组织 **[@openutx](https://github.com/openutx)** 发起者、**[@smart-test-ti](https://github.com/smart-test-ti)** 核心成员（**SoloX** 核心开发者）
 
 ---
 
 ### 🚀 Core & Original Projects
 
-- **[SoloX](https://github.com/smart-test-ti/SoloX)**（**1.3k★** · 主要开发者）
-  Android / iOS 移动端实时性能测试与采集平台，参与核心架构演进与功耗采集等核心模块研发。
-- **[TabQA](https://tabqa.openutx.cn/)**（[Chrome Web Store](https://chromewebstore.google.com/detail/tabqa/ddbodfcbakkoakaonpodnpgbkmmgpedp) · [GitHub](https://github.com/openutx/TabQA)）
-  浏览器侧边栏 Android 零依赖真机测试与排障扩展：基于 **WebUSB** 实现免本地 ADB/客户端的真机投屏操控、WebView 抓包（cURL / HAR 导出）、Logcat / Console 日志捕获、截图录屏与一键生成结构化 Bug 报告。
-- **[figma-mcp-cached](https://github.com/Pactortester/figma-mcp-cached)**（`TypeScript` · 82★）
-  带磁盘持久化缓存的 Figma Context MCP Server，降低 API 限流风险并显著提升 AI Agent 读取设计稿的性能。
-- **[swaggerjmx](https://github.com/Pactortester/swaggerjmx)**（`Python` · 115★）
-  将 Swagger / YApi 接口文档自动转换为 JMeter `.jmx` 压测脚本的接口测试效率工具。
-- **[garbevents](https://github.com/Pactortester/garbevents)**（`Python` · 111★）
-  面向移动端与客户端的埋点数据自动化测试工具。
-- **[monitors](https://github.com/Pactortester/monitors)**（`Python` · 22★）
-  轻量级应用性能监控工具。
-- **[utx](https://github.com/openutx/utx)**（`Python` · 20★）
-  轻量级 Python UI 自动化测试框架（配套工具：[react-agiletc-minder-editor](https://github.com/Pactortester/react-agiletc-minder-editor)、[diskq](https://github.com/Pactortester/diskq)、[wpts](https://github.com/Pactortester/wpts)）。
+- **[SoloX](https://github.com/smart-test-ti/SoloX)**（`1.3k★` · **核心开发者**）— 移动端实时性能测试平台，主导核心架构与功耗采集研发
+- **[TabQA](https://tabqa.openutx.cn/)**（`Chrome Web Store` · [商店](https://chromewebstore.google.com/detail/tabqa/ddbodfcbakkoakaonpodnpgbkmmgpedp) · [GitHub](https://github.com/openutx/TabQA)）— 基于 WebUSB 的零依赖浏览器端真机调试与抓包排障平台
+- **[swaggerjmx](https://github.com/Pactortester/swaggerjmx)**（`Python` · `115★`）— Swagger / YApi 接口规范一键编译为 JMeter 压测工程
+- **[garbevents](https://github.com/Pactortester/garbevents)**（`Python` · `111★`）— 移动端与客户端埋点数据自动化质量保障引擎
+- **[figma-mcp-cached](https://github.com/Pactortester/figma-mcp-cached)**（`TypeScript` · `82★`）— 面向 AI Agent 的高性能磁盘缓存 Figma MCP Server
 
 ---
 
@@ -62,10 +53,10 @@
 
 | Project | Stars | Focus & Impact |
 | --- | :---: | --- |
-| **[mitmproxy/mitmproxy](https://github.com/mitmproxy/mitmproxy)** | `47.3k★` | 开源 HTTPS 抓包与中间人代理工具 · Web UI 导出能力修复 |
-| **[locustio/locust](https://github.com/locustio/locust)** | `28.3k★` | Python 分布式性能压测框架 · 测试报告体验优化 |
-| **[AirtestProject/Airtest](https://github.com/AirtestProject/Airtest)** | `9.7k★` | 跨平台 UI 自动化测试框架 · Android 设备信息与报告异常修复 |
-| **[DevAgentForge/Open-Claude-Cowork](https://github.com/DevAgentForge/Open-Claude-Cowork)** | `3.4k★` | 开源桌面端 AI Agent 协作助手 · 可视化 API 配置与回退逻辑 |
+| **[mitmproxy/mitmproxy](https://github.com/mitmproxy/mitmproxy)** | `47.3k★` | 顶级 HTTPS 抓包基础设施 · 突破 Web UI 流量导出链路瓶颈 |
+| **[locustio/locust](https://github.com/locustio/locust)** | `28.3k★` | 分布式性能压测框架 · 参与 Web 压测报告体系建设 |
+| **[AirtestProject/Airtest](https://github.com/AirtestProject/Airtest)** | `9.7k★` | 跨平台 UI 自动化引擎 · 攻坚真机识别与测试报告稳定性 |
+| **[DevAgentForge/Open-Claude-Cowork](https://github.com/DevAgentForge/Open-Claude-Cowork)** | `3.4k★` | 开源 AI Agent 协作平台 · 主导模型 API 配置与容错回退机制 |
 
 ---
 
