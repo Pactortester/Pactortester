@@ -23,8 +23,7 @@
 ### 👨‍💻 About Me
 
 - 🏆 **10 年测试开发与质量工程经验**（ISTQB-FL 认证），曾任产品线测试负责人 / 高级测试开发 / AI 评测负责人，带队从 0 到 1 搭建多端自动化与质量体系，保障 **5500w+ 用户** 级产品交付
-- 🧠 专注 **LLM / Agent 质量评测与 AI 测试工具链**：构建 **异步评测 Harness**、**规则断言 + LLM-as-a-Judge** 联合裁判、`Langfuse` 全链路遥测及 **Dify + MCP + RAG** 用例生成工作流
-- 🧪 开源组织 **[@openutx](https://github.com/openutx)** 发起者、**[@smart-test-ti](https://github.com/smart-test-ti)** 核心成员（**SoloX** 核心开发者），原创开源项目累计 **370+ Stars**
+- 🧪 开源组织 **[@openutx](https://github.com/openutx)** 发起者、**[@smart-test-ti](https://github.com/smart-test-ti)** 核心成员（**SoloX** 核心开发者），个人开源项目累计 **370+ Stars**
 - 🎯 **Open to Work**：**资深测试开发 / AI 测试 / AI 评测 / 自动化架构**（北京 · Onsite / Remote） · 📧 **[jiawei.li2@qq.com](mailto:jiawei.li2@qq.com)**
 
 ---
@@ -32,7 +31,7 @@
 ### 🧠 AI Testing & Quality Engineering Highlights
 
 - **AI 评测体系与异步 Harness**：基于 WebSocket 解耦对话执行与裁判采样，融合规则硬断言 + `LLM-as-a-Judge` + `Langfuse Trace`；构建 **7 类场景 / 9 维度** 中英韩评测集与质量 / 性能（TTFT、TPOT）/ Token 成本联合观测看板，支撑 5 模型选型与回归对比
-- **AI 赋能测试提效**：落地 `Dify + MCP + RAG` 基于需求与 UI 稿自动生成用例（核心场景采纳率 **80%+**）、PR 变更精准测试（提效 **50%–70%**）及 **AI Coding + MCP** 半个月端到端研发测试上架实践
+- **AI 赋能研发测试提效**：落地 `Dify + MCP + RAG` 基于需求与 UI 稿自动生成用例（核心场景采纳率 **80%+**）、PR 变更精准测试（提效 **~50%**）及 **AI Coding + MCP** 2 周端到端研发测试上架实践
 - **大规模自动化发布卡点**：整合精准测试、性能基线、埋点校验与崩溃监控，将千万级 App 发布前回归周期从 **1 天压缩至 1 小时**
 
 ---
@@ -79,7 +78,7 @@
 </p>
 
 <p align="center">
-  <sub><strong>AI Eval & Testing:</strong> LLM-as-a-Judge · Langfuse · Dify · N8N · RAG · MCP · Pytest · Airtest · Selenium · JMeter · Jenkins · SQLite</sub>
+  <sub><strong>Testing & AI Stack:</strong> Langfuse · LLM-as-a-Judge · Dify · N8N · RAG · MCP · Pytest · Airtest · Selenium · JMeter · Jenkins · SQLite</sub>
 </p>
 
 ---
@@ -104,6 +103,6 @@
 </p>
 
 <p align="center">
-  <sub>📮 联系合作 / 内推：<strong><a href="mailto:jiawei.li2@qq.com">jiawei.li2@qq.com</a></strong> &nbsp;|&nbsp; 右侧二维码为个人测试开发公众号</sub>
+  <sub>📮 联系合作 / 内推：<strong><a href="mailto:jiawei.li2@qq.com">jiawei.li2@qq.com</a></strong> &nbsp;|&nbsp; 扫码关注个人测试开发公众号</sub>
 </p>
 
