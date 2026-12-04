@@ -35,20 +35,37 @@
 
 - 🌱 **Python Full Stack Test Engineer**，专注 **自动化测试框架、测试工具链研发、CI/CD 与 AI 测试/评测**
 - 🔭 擅长将工程化与 **AI Agent** 能力落地到实际质量保障与测试提效场景
-- 🧪 开源组织 **[@openutx](https://github.com/openutx)** 发起者，持续建设面向测试与研发的效率工具
+- 🧪 开源组织 **[@openutx](https://github.com/openutx)** 发起者、**[@smart-test-ti](https://github.com/smart-test-ti)** 核心成员（**SoloX** 主要开发者）
 
 ---
 
-### 🚀 Featured Projects
+### 🚀 Core & Original Projects
 
+- **[SoloX](https://github.com/smart-test-ti/SoloX)**（**1.3k★** · 主要开发者）
+  Android / iOS 移动端实时性能测试与采集平台，参与核心架构演进与功耗采集等核心模块研发。
 - **[TabQA](https://tabqa.openutx.cn/)**（[Chrome Web Store](https://chromewebstore.google.com/detail/tabqa/ddbodfcbakkoakaonpodnpgbkmmgpedp) · [GitHub](https://github.com/openutx/TabQA)）
-  浏览器侧边栏 Android 零依赖真机测试与排障工具：基于 **WebUSB** 实现免本地 ADB/客户端的真机投屏操控、WebView 抓包（cURL / HAR 导出）、Logcat / Console 日志捕获、截图录屏与一键生成结构化 Bug 报告。
-- **[utx](https://github.com/openutx/utx)**
-  轻量级 Python UI 自动化测试框架，专注于用更简洁的 Python 代码编写与维护自动化测试。
-- **[phone-harness](https://github.com/Pactortester/phone-harness)**
-  面向 AI Agent 的手机控制与移动端自动化探索工具。
-- **[diskq](https://github.com/Pactortester/diskq)**
-  基于磁盘持久化的 Python 队列组件。
+  浏览器侧边栏 Android 零依赖真机测试与排障扩展：基于 **WebUSB** 实现免本地 ADB/客户端的真机投屏操控、WebView 抓包（cURL / HAR 导出）、Logcat / Console 日志捕获、截图录屏与一键生成结构化 Bug 报告。
+- **[figma-mcp-cached](https://github.com/Pactortester/figma-mcp-cached)**（`TypeScript` · 82★）
+  带磁盘持久化缓存的 Figma Context MCP Server，降低 API 限流风险并显著提升 AI Agent 读取设计稿的性能。
+- **[swaggerjmx](https://github.com/Pactortester/swaggerjmx)**（`Python` · 115★）
+  将 Swagger / YApi 接口文档自动转换为 JMeter `.jmx` 压测脚本的接口测试效率工具。
+- **[garbevents](https://github.com/Pactortester/garbevents)**（`Python` · 111★）
+  面向移动端与客户端的埋点数据自动化测试工具。
+- **[monitors](https://github.com/Pactortester/monitors)**（`Python` · 22★）
+  轻量级应用性能监控工具。
+- **[utx](https://github.com/openutx/utx)**（`Python` · 20★）
+  轻量级 Python UI 自动化测试框架（配套工具：[react-agiletc-minder-editor](https://github.com/Pactortester/react-agiletc-minder-editor)、[diskq](https://github.com/Pactortester/diskq)、[wpts](https://github.com/Pactortester/wpts)）。
+
+---
+
+### 🤝 Open Source Contributions
+
+| Project | Stars | Focus & Impact |
+| --- | :---: | --- |
+| **[mitmproxy/mitmproxy](https://github.com/mitmproxy/mitmproxy)** | `47.3k★` | 开源 HTTPS 抓包与中间人代理工具 · Web UI 导出能力修复 |
+| **[locustio/locust](https://github.com/locustio/locust)** | `28.3k★` | Python 分布式性能压测框架 · 测试报告体验优化 |
+| **[AirtestProject/Airtest](https://github.com/AirtestProject/Airtest)** | `9.7k★` | 跨平台 UI 自动化测试框架 · Android 设备信息与报告异常修复 |
+| **[DevAgentForge/Open-Claude-Cowork](https://github.com/DevAgentForge/Open-Claude-Cowork)** | `3.4k★` | 开源桌面端 AI Agent 协作助手 · 可视化 API 配置与回退逻辑 |
 
 ---
 
@@ -56,6 +73,8 @@
 
 <p align="center">
   <img height="32" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/python/python.png" alt="Python" title="Python" />
+  &nbsp;&nbsp;
+  <img height="32" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/typescript/typescript.png" alt="TypeScript" title="TypeScript" />
   &nbsp;&nbsp;
   <img height="32" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/javascript/javascript.png" alt="JavaScript" title="JavaScript" />
   &nbsp;&nbsp;
@@ -77,7 +96,7 @@
 <p align="center">
   <a href="https://github.com/Pactortester">
     <img
-      src="https://github-readme-stats.shion.dev/api?username=Pactortester&show_icons=true&hide_border=true&theme=transparent&cache_seconds=86400"
+      src="https://github-readme-stats.shion.dev/api?username=Pactortester&show_icons=true&hide_border=true&theme=transparent&include_all_commits=true&cache_seconds=86400"
       alt="Pactortester's GitHub Stats"
       width="420"
     />
